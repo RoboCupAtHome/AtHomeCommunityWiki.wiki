@@ -11,7 +11,10 @@ There is an official homepage of the RoboCup@Home league at [http://www.robocupa
 
 === Official Wiki ===
 
-In order to simplify and unify the exchange of relevant information we have set up this [https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki AtHome Community Wiki]. To contribute, i.e. to add/edit/change things you need (to create) a Github account.
+In order to simplify and unify the exchange of relevant information we have set up this [https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki AtHome Community Wiki]. To contribute, i.e. to add/edit/change things you need (to create) a Github account and be added as a collaborator to this repository.
+When [https://help.github.com/articles/adding-outside-collaborators-to-repositories-in-your-organization/ added], you will be set to "Read" access on the code, but this gives you edit rights to this wiki. 
+
+To become a collaborator, please request so at [https://github.com/RoboCupAtHome/AtHomeCommunityWiki/issues/1 the Collaborator issue]
 
 === Community ===
 
