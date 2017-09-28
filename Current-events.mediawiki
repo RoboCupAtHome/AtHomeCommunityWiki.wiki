@@ -11,20 +11,24 @@
 = Past RoboCup Events =
 
 == 2017 ==
-* [www.robocup2017.org RoboCup 2017] 25 to 31 July 2017, Nagoya, Japan
+
+* The [http://www.robocup2017.org RoboCup 2017] 25 to 31 July 2017, Nagoya, Japan
 
 == 2016 ==
-* [www.robocup2016.org RoboCup 2016] 28 June 2016 to 04 July 2016, Leipzig, Germany
+
+* The [http://www.robocup2016.org RoboCup 2016] 28 June 2016 to 04 July 2016, Leipzig, Germany
 
 == 2015 ==
-* [www.robocup2015.org RoboCup 2015] 17 to 23 July 2015, Hefei, China
+
+* The [http://www.robocup2015.org RoboCup 2015] 17 to 23 July 2015, Hefei, China
 
 == 2014 ==
-* [http://www.robocup2014.org/ RoboCup 2014] 19 to 25 July 2014, Joao Pessoa, Brazil
+
+* The [http://www.robocup2014.org/ RoboCup 2014] 19 to 25 July 2014, Joao Pessoa, Brazil
 
 == 2013 ==
 
-* [http://www.robocup2013.org/ RoboCup 2013] June 24-30 2012, Eindhoven, The Netherlands.
+* The [http://www.robocup2013.org/ RoboCup 2013] June 24-30 2012, Eindhoven, The Netherlands.
 
 == 2012 ==
 * The [http://2012.iranopen.ir/ IranOpen 2012], Tehran, Iran April 3-7 2012.
