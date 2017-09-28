@@ -15,6 +15,6 @@ In order to simplify and unify the exchange of relevant information we have set 
 
 === Community ===
 
-* If you want to add/edit something in this wiki but you are not sure whether it is ok you can discuss it first on the [issues https://github.com/RoboCupAtHome/AtHomeCommunityWiki/issues] of this repository.
+* If you want to add/edit something in this wiki but you are not sure whether it is ok you can discuss it first on the [https://github.com/RoboCupAtHome/AtHomeCommunityWiki/issues issues] of this repository.
 * There is also a [https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Teams list of teams] in RoboCup@Home.
 * You might want to join the [http://www.facebook.com/home.php#/group.php?gid=73573368968&ref=mf RoboCup@Home Facebook Group].
