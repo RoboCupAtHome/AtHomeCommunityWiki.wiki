@@ -1,0 +1,1 @@
+The rules of the RoboCup@Home league are being administered by the Technical Committee and are released in form of the rulebook. The current version of the rulebook is always available on the [http://www.robocupathome.org/ RoboCup@Home homepage]. If you have any suggestions for changes please contact the TC or use the official mailinglist.
