@@ -1,0 +1,25 @@
+== What is RoboCup@Home ==
+
+RoboCup@Home is one of several leagues within [http://www.robocup.org RoboCup]. It focuses on real-world applications and human-machine interaction with autonomous robots. The aim is to foster the development of useful robotic applications that can assist humans in everyday life.
+
+== RoboCup@Home Infrastructure ==
+
+=== Official Homepage ===
+
+There is an official homepage of the RoboCup@Home league at [http://www.robocupathome.org/ http://www.robocupathome.org/]. You can find general information on RoboCup@Home there as well as the latest version of the [[Rules|rulebook]] for the competition.
+
+
+=== Official Wiki ===
+
+In order to simplify and unify the exchange of relevant information we have set up this [http://robocup.rwth-aachen.de/athomewiki AtHome-Wiki]. To contribute, i.e. to add/edit/change things you need to [[Special:Userlogin|create an account and log in]].
+
+== RoboCup@Home Wiki ==
+
+This is the RoboCup@Home Wiki. To prevent misuse (spam/...) we only allow registered users to edit. Hence, if you do not already have an account you'll need to apply for one (see top right corner on each page). We'll try to approve account requests as soon as possible. Please try to be patient though =).
+
+=== Community ===
+
+* If you want to add/edit something in this wiki but you are not sure whether it is ok you can discuss it first on the [[AtHomeWiki_talk:Community_Portal|discussion part ]] of this page (also reachable via the discussion-tab above).
+* You can have a look at all registered users at the [[Special:Listusers|List of Users]].
+* There is also a [[Teams|List of Teams]] in RoboCup@Home.
+* You might want to join the [http://www.facebook.com/home.php#/group.php?gid=73573368968&ref=mf RoboCup@Home Facebook Group].
