@@ -1,0 +1,57 @@
+Collection of links to videos, photos, audio, and other multimedia stuff featuring RoboCup@Home and related content
+
+== Photos ==
+
+
+* Here is a collection of photo albums from previous'robocup@home' competitions (2006 till 2008) at [http://picasaweb.google.com/RoboCupAtHome Picasa]. (Thomas Wisspeintner)
+
+* Search for 'robocup@home' at [http://flickr.com/search/?q=robocup%40home Flickr].
+
+* There's an album at [http://picasaweb.google.com/ Picasa] from the [http://picasaweb.google.com/ben.axelrod/RoboCupHomeFloor RoboCup@Home-floor from RoboCup 2007 in Atlanta] before the arena was set up.
+
+* Bender's photos talking to young children about renewable energies during the chilean week of science are available at this [http://bender.li2.uchile.cl/PhotoGallery.htm#2 Gallery] . (UChile Homebreakers)
+
+* Photos from eR@sers at [http://robot.lab.tamagawa.ac.jp/robocup/index.php?athome#ab7c1250]
+
+* [http://turing.iimas.unam.mx/~golem/pictures_golem-ii+.html Photo Gallery] of Golem-II+, the Golem Team's service robot.
+
+* Photos of team NimbRo@Home, University of Bonn at [http://www.ais.uni-bonn.de/nimbro/@Home]
+
+== Videos ==
+
+* Official RoboCup@Home [http://www.youtube.com/user/RoboCupAtHome Videos] on YouTube.
+
+* The [http://www.meta-mechanics.org Meta-Mechanics] have put their video archive (China 2008, more than 14hours in 1080p HDTV) on their FTP site (ftp://128.131.30.120/Robocup/ User:robocup PW:Graz2009). The FTP site features also the offical RoboCup@Home [http://www.youtube.com/user/RoboCupAtHome YouTube] Videos in excellent quality (720p, precut for Promotion Slides). Please use the .torrent links on the site for downloads of the huge file -> We have 100 MBit Torrent Server 24/7 online (make sure you configured port forwarding in your firewall). 
+
+* Search for 'robocup@home' at [http://youtube.com/results?search_query=robocup%40home YouTube].
+
+* The [http://robocup.rwth-aachen.de/ AllemaniACs] have put all their performances from the [http://www.robocup-us.org/ RoboCup 2007 in Atlanta] on [http://www.youtube.com/AllemaniACs their YouTube-page].
+
+* Bender's Robocup 2007 qualification [http://www.robocup.cl/athome/videos/athomequalificationvideo.wmv Video]. (UChile Homebreakers)
+
+* [http://www.uni-koblenz.de/~agas/robbieX/?page_id=64#athome Video blog] of team homer@UniKoblenz at the German Open 2008
+
+* RoboCup@Home performances of the team [http://www.b-it-bots.de b-it-bots] in the [http://www.b-it-bots.de/Media/Media.html media section] of their [http://www.b-it-bots.de website]: [http://www.b-it-bots.de/Media/Pages/Robocup%40Home_WM_2008.html videos].
+
+* Performance and application results of the SLAM approach developed by Dirk Holz ([http://www.b-it-bots.de b-it-bots]) are available in the [http://www.b-it-bots.de/Media/Media.html media section] of the [http://www.b-it-bots.de b-it-bots website]: [http://www.b-it-bots.de/Media/Pages/SLAM.html videos] <br /> The complete approach and efficient implementations in C++ will be published soon (here in the wiki).
+
+* [http://www.youtube.com/user/homerUniKoblenz Youtube Channel of team homer@UniKoblenz]
+
+* Performances of the team [http://www.nimbro.net/@Home NimbRo@Home, University of Bonn]: [http://www.ais.uni-bonn.de/nimbro/@Home videos after 2010] [http://www.ais.uni-bonn.de/nimbro/@Home/media.html videos until 2010]
+
+* Videos from eR@sers at [http://robot.lab.tamagawa.ac.jp/robocup/index.php?athome#jcf5ab8e]
+
+* [http://turing.iimas.unam.mx/~golem/videos_golem-ii+.html Video Gallery] of Golem-II+, the Golem Team's service robot.
+
+* Markovito's [http://ccc.inaoep.mx/~markovito/media.html video gallery]
+
+== Audio ==
+
+
+== Other ==
+
+* Some RH-Y examples (photos, videos) are available at the following address: [http://rahe.populus.ch/rub/4 here] . The website of most other RAH Teams probably also provide this kind of information.
+
+
+
+[[Category:Media]][[Category:Overview]]
