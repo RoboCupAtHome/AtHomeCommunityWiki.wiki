@@ -1,0 +1,11 @@
+The following is a list of notable motor controllers:
+
+
+== Closed loop ==
+* [http://www.maxonmotor.com/ Maxon Motor] EPOS is a digital motion controller capable of position, velocity, and current mode. In addition, the EPOS also accepts external signals to operate in “Step & Direction” mode or “Master Encoder” mode (“electronic gearbox”). The small package size and cost-efficient design makes the EPOS an ideal choice for controlling brush or brushless motors.
+
+* [http://www.galilmc.com/ Galil] Galil multi-axis motor controller.
+
+== Open loop / Amplifier ==
+
+* [http://www.robot-electronics.co.uk/ Devandtech] Cheap Openloop(and Closed loop) Controllers.
