@@ -1,0 +1,17 @@
+The following is a list of notable machine vision libraries.
+
+
+== Non-proprietary ==
+
+* [http://opencvlibrary.sourceforge.net/ OpenCV] (Open Source Computer Vision) is a library of programming functions mainly aimed at real time computer vision. Example applications are Human-Computer Interaction (HCI); Object Identification, Segmentation and Recognition; Face Recognition; Gesture Recognition; Motion Tracking, Ego Motion, Motion Understanding; Structure From Motion (SFM); and Mobile Robotics. 
+''.NET Wrapper:'' [http://www.emgu.com/ Emgu CV]
+
+* [http://www.exploits.org/v4l/ Video4Linux] or [http://www.exploits.org/v4l/ V4L] is a video capture API for Linux. Several USB web cams, TV tuners, and other devices are supported. Video4Linux is closely integrated with the Linux kernel. Video4Linux was named after Video for Windows (which is sometimes abbreviated "V4W"), but is not technically related to it.V4L is in its second version. The original V4L was introduced late into the 2.1.X development cycle of the Linux kernel. [http://linux.bytesex.org/v4l2/ Video4Linux2] fixed some design bugs and started appearing in the 2.5.X kernels. Video4Linux2 drivers include a compatibility mode for Video4Linux1 application, though practically, the support can be incomplete and it is recommended to use V4L2 devices in V4L2 mode.
+
+* [http://kbsg.rwth-aachen.de/~belle/software.html Randomized Trees] is an experimental face recognition prototype in C++. The system grows random trees for face recognition and face learning (learning of new identities on the fly) and was implemented by the [http://robocup.rwth-aachen.de/ AllemaniACs] team at RWTH-Aachen. It was tested at the German Open 2008 and the RoboCup World Cup in Suzhou. It might be possible to extend or refactor the code for general object recognition as well. If the code is used in any way, please reference the corresponding [http://kbsg.rwth-aachen.de/~schiffer/pubs/icpr2008rff.bib Paper] (see corresponding entry also at [[Publications#Vision]]). This code is currently embedded in the Fawkes framework scheduled to be released by the end of the year 2008 by the [http://robocup.rwth-aachen.de/ AllemaniACs].
+
+== Proprietary == 
+
+* [http://www.neurotechnology.com/verilook.html VeriLook] VeriLook facial identification technology is intended for biometric systems developers and integrators. The technology assures system performance and reliability with live face detection, simultaneous multiple face recognition and fast face matching in 1-to-1 and 1-to-many modes.
+
+* [http://luxand.com Luxand] Luxand FaceSDK enables Microsoft Visual C++, C#, VB, and Borland Delphi developers to build Web, Windows, Linux, and Macintosh applications with face recognition and face-based biometric identification functionality.
