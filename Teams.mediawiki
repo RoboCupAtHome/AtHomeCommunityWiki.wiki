@@ -13,9 +13,37 @@ list of participations (competition/year)
 |}
 </center>
 
+== DSPL ==
 
+=== A-F ===
+* '''AISL-TUT''' <br/> Toyohashi University of Technology, Japan <br/> [http://www.aisl.cs.tut.ac.jp/robocup Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
 
-== A-F ==
+* '''Duckers''' <br/> Ritsumeikan University, Japan <br/> [https://emlab.jimdo.com/ Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+* '''eR@sers''' <br/> Affiliation, Country <br/> [https://sites.google.com/site/erasers2050/home/ Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+=== G-L ===
+* '''Hibikino-Musashi@Home SPL''' <br/> Kyushu Institute of Technology, Japan <br/> [http://www.brain.kyutech.ac.jp/~hma/wordpress/ Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+* '''JSK@Home''' <br/> University of Tokyo, Japan <br/> [http://www.jsk.t.u-tokyo.ac.jp Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+=== M-R ===
+
+=== S-Z ===
+* '''Team Northeastern''' <br/> Northeastern University, EE.UU <br/> [http://robot.neu.edu/frasier Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/watch?v=LtnKF6GAniQ 2017]<br/> @Home participations: since 2017
+
+* '''Tech United DSPL''' <br/> Eindhoven University of Technology, The Netherlands<br/> [https://github.com/tue-robotics Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+* '''Tritons-SPL''' <br/> University of California, EE.UU <br/> [http://....html Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+* '''UNSW@Home''' <br/> University of New South Wales, Australia <br/> [https://www.engineering.unsw.edu.au/computer-science-engineering/research/research-activities/robocup-at-home Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+* '''UT Austin Villa''' <br/> University of Texas at Austin, EE.UU <br/> [http://www.cs.utexas.edu/AustinVilla/athome/Team2017/ Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+== OPL ==
+
+=== A-F ===
+
 * '''AIBOT(China)''', <br/> [http://www.nankai.edu.cn/ Nankai University], China <br/> [http://www.isi-lab.com.cn/a/Project/20150217/92.html Website], [http://115.com/?ct=preview&ac=location&pickcode=efjtw7fd51dfszfgg TDP], [https://www.youtube.com/watch?v=rpHill09nu8&feature=youtu.be Qualification Video (youtube)] <br/> @Home-participations: JapanOpen2014(2nd)
 * '''AllemaniACs''', <br/> [http://www.rwth-aachen.de/ RWTH Aachen University], Germany, <br/> [http://robocup.rwth-aachen.de/athome Website], [http://robocup.rwth-aachen.de/files/allemaniacs2009home.pdf Latest TDP], [http://robocup.rwth-aachen.de/athome/qualification2009 QualiVideo] <br/> @Home-participations: RoboCup2006(1st), GermanOpen2007(1st), RoboCup2007(1st), GermanOpen2008(1st), RoboCup2008(2nd), RoboCup2009
 * '''AUT@Home(Sepanta)''' <br/> [http://aut.ac.ir Amirkabir University (polytechnic Tehran)], Iran <br/> [http://sar.aut.ac.ir/en/?p=96 Homepage], [http://aut-arc.webs.com/AUT@HomeTDP_WorldCup2014.pdf TDP2014 ],[http://sar.aut.ac.ir/en/wp-content/uploads/2016/04/Sepanta_2016.pdf TDP2016 ], [http://sar.aut.ac.ir/en/index.php/sepanta/  Gallery] , [https://www.youtube.com/watch?v=OVY5lvUJCMY  Qualification Video] <br/> @Home Participations: IranOpen 2008 (3rd), RoboCup 2008 (5th), IranOpen 2009 (1st), RoboCup 2009, IranOpen 2010 (3rd), Robocup 2010, AUTcup2012(2nd), AUTcup2013(1st), Iranopen2014(2nd) , Robocup2014 (8th) .
@@ -38,7 +66,7 @@ list of participations (competition/year)
 * '''eR@sers''', <br/> [http://www.tamagawa.jp/en/ Tamagawa University],[http://www.uec.ac.jp/eng/index.html The University of Electro-Communications],[http://www.nict.go.jp/index.html NICT], JAPAN ,<br/> [https://sites.google.com/site/erasers2050/ Website], [https://sites.google.com/site/erasers2050/file-cabinet latest TDP],[https://sites.google.com/site/erasers2050/photos-movies Photo and Video] <br/> @Home-participations: JapanOpen2008(1st), RoboCup2008(Champion!!),JapanOpen2009(1st),RoboCup2009(2nd),JapanOpen2010(1st),RoboCup2010(Champion!!)
 * '''Flea''', <br/> TU Graz, Austria, <br/> [http://www.flea.at/ homepage]
 
-== G-L ==
+=== G-L ===
 
 * '''Golem''' <br/>[http://unam.mx/index/en National Autonomous University of Mexico], Mexico <br/>[http://golem.iimas.unam.mx/home.php?lang=en&sec=home Team Homepage], [http://turing.iimas.unam.mx/~golem/pubs/tdp_Golem-II+_2014.pdf TDP 2014], [http://turing.iimas.unam.mx/~golem/pubs/tdp_Golem-II+_2013.pdf TDP 2013], [http://turing.iimas.unam.mx/~golem/pubs/tdp_Golem-II+_2012.pdf TDP 2012], [http://turing.iimas.unam.mx/~golem/pubs/tdp_Golem-II+_2011.pdf TDP 2011] <br />Qualification Videos 2014: [http://www.youtube.com/watch?v=CRhtY6_JeXQ Follow Me]. <br />Qualification Videos 2013: [http://www.youtube.com/watch?v=99XhhEkyIz4 Clean-It Up], [http://www.youtube.com/watch?v=WFKr8p5BcjI Who is Who]. <br />Qualification Videos 2012: [http://youtu.be/PibZEMNIiYA Follow Me]. <br />Qualification Videos 2011: [http://www.youtube.com/watch?v=pYv0sjcoISs Inspection and Poster], [http://www.youtube.com/watch?v=AzXWuZDWopU Open Challenge]. <br /> @Home Participations: RoboCup 2011, German Open 2012 (3rd), RoboCup 2012 (8th), RoboCup 2013 (Innovation Award).
 * '''homer@UniKoblenz''' <br/> [http://www.uni-koblenz-landau.de/koblenz/ University of Koblenz], Germany <br/>[http://homer.uni-koblenz.de/ Team Homepage], [http://userpages.uni-koblenz.de/~vseib/Seib2015R2H.pdf TDP 2015], [http://www.uni-koblenz.de/~agas/Documents/Seib2014R2H.pdf TDP 2014], [http://www.uni-koblenz.de/~agas/Documents/Seib2013R2H.pdf TDP 2013], [http://www.uni-koblenz.de/~agas/Documents/Seib2012R2H.pdf TDP 2012], [http://userpages.uni-koblenz.de/~robbie/16/wp-content/uploads/2011/01/tdp_homer_2011_final.pdf TDP 2011], [http://userpages.uni-koblenz.de/~robbie/fileadmin/pdfs/tdp_homer_2010.pdf TDP 2010] [http://userpages.uni-koblenz.de/~agas/robbie12/wp-content/uploads/2009/04/tdp_homer_2009.pdf TDP 2009] [http://www.uni-koblenz.de/~agas/Documents/Hans2008R2H.pdf TDP 2008]<br/> Qualification Videos: [https://www.youtube.com/watch?v=zoe3vpOs3-w 2016], [http://youtu.be/HtTJa2QF_y0 2015], [http://youtu.be/tmNkCBXdYHQ 2014], [http://youtu.be/HaBDGt15l2M   2013], [http://www.youtube.com/watch?v=C1OWXYh3Ulw   2012], [http://www.youtube.com/watch?v=ZKFdVmYXIN8   2011], [http://www.youtube.com/watch?v=pVFebt8eB7U   2010], [http://www.youtube.com/watch?v=hKnGVpWPBCE   2009] <br/> @home participations: <br/> German Open 2008, 2009, and 2010: 3rd, 2011: 5th, 2012: 4th, 2013: 3rd, 2014: 5th, 2015: 2nd; <br/> RoboCup 2008, 2009, and 2010: 4th, 2010: Innovation Award, 2011: Stage 2, 2012: 5th, TechnicalChallenge Award, 2013: 5th, 2014: not participated, 2015: 1st <br/> RoCKIn participations: 2014 Camp: Best presentation, 2014 Competition: 1st in overall ranking, 2nd in Object Perception Challenge, 2015 Camp: Best presentation, 2015 Competition: 1st in overall ranking (together with team SocRob), Best Team award, 1st in Navigation FBM, 1st in Getting to Know my Home TBM <br/> Contribution from the TechnicalChallenge 2012: [http://wiki.ros.org/obj_rec_surf Software], [http://www.uni-koblenz.de/~agas/Documents/Seib2013ORU.pdf Paper]
@@ -47,7 +75,7 @@ list of participations (competition/year)
 * '''KameRider''' <br/> [http://www.u-tokyo.ac.jp/en/index.html UT] (Japan), [http://english.nankai.edu.cn/ NKU] (China), [http://www.utm.my/ UTM] (Malaysia), [http://www.shibaura-it.ac.jp/en/ SIT] (Japan) <br/> Homepage: http://openbotics.org/kamerider/ <br/> TDPs: [https://drive.google.com/file/d/0BxAq0E8pul1OdFZldHI2RkZfaWM/view?usp=sharing TDP 2015], [https://drive.google.com/file/d/0BxAq0E8pul1OaTVBeGJBengyYWs/view?usp=sharing TDP 2016] <br/> Qualification Videos: [https://www.youtube.com/watch?v=FuHONIFzgp0 Video 2015], [https://www.youtube.com/watch?v=HRZgdx3jurg Video 2016] <br/> @Home Participations: Japan Open 2013 (Sim 2nd), Japan Open 2014 (Sim 2nd), Japan Open 2015 (SPL Beta 1st, Sim 3rd), RoboCup 2015 (7th) <br/> Contribution: [http://www.robocupathomeedu.org/ RoboCup@Home Education]
 * '''LeonRobot Team''' <br /> LeonRobot  = [http://robotica.unileon.es Grupo de Robótica Unileon ] + [http://www.robotica.gsyc.es/  Grupo de Robótica de la URJC], Spain, <br /> [http://robotica.unileon.es/mediawiki/index.php/RoboCup Robocup Team homepage], [http://robotica.unileon.es/mediawiki/documents/TDP_LeonRobot_31032016.pdf TDP 2016], [https://www.youtube.com/watch?v=pU4avjbgFMQ 2016 Qualification Videos Playlist]
 
-== M-R ==
+=== M-R ===
 
 * '''Machinilog''' <br/> Bahria University Islamabad, Pakistan <br/> [https://machinilog.wixsite.com/machinilog Homepage], [https://drive.google.com/file/d/0B02-okaqBxPYTlZ3QlE3UUt0X0U/view?usp=sharing  TDP 2016], [http://ashbeeaslam.wix.com/machinilog#!videos/o0p38 Videos 2016] <br/> AtHome-participation: RoboCup2016
 * '''Markovito''' <br/> INAOE, Mexico <br/>[http://ccc.inaoep.mx/~markovito Homepage], [http://ccc.inaoep.mx/~markovito/Markovito_files/TDPMarkovito2014.pdf  TDP], [http://youtu.be/X4iTFswdTBk Video]
@@ -72,7 +100,7 @@ list of participations (competition/year)
 * '''Robo-Erectus @Home''' <br/> Singapore<br/> [http://www.robo-erectus.org Homepage][http://www.robo-erectus.org/RES_home.pdf TDP]
 * '''Robocit''' <br/> Ferdowsi University of Mashad, Iran <br/> [http://robocit.um.ac.ir Homepage], Latest TDP[http://robocit.um.ac.ir/Downloads/TDP%20Robohome.pdf]
 
-== S-Z ==
+=== S-Z ===
 
 * '''Satrap''' <br/> Iran <br/> [http://www.satrapteam.ir/ homepage]
 
@@ -104,3 +132,25 @@ list of participations (competition/year)
 * '''Walking Machine''' <br/> [http://en.etsmtl.ca/en/home?lang=en-ca École de technologie supérieure], Université du Québec, Canada <br/>  [http://walkingmachine.ca  Team's homepage], [https://www.youtube.com/watch?v=x5hzugan50k Video 2016] [https://www.youtube.com/watch?v=bBpCaCsV_H4&t Video 2017] [https://github.com/WalkingMachine/wm_robocup_tdp/blob/master/documents/TDP_WalkingMachine_Robocup%202017.pdf TDP 2017] <br>@Home Participations: RoboCup 2016 <br/>
 * '''WrightEagle@Home''' <br/> [http://www.ustc.edu.cn University of Science and Technology of China], China <br/> [http://ai.ustc.edu.cn/en/robocup/atHome HomePage],[http://ai.ustc.edu.cn/en/robocup/atHome/files/WEHome2017TDP.pdf Latest TDP],[http://ai.ustc.edu.cn/en/robocup/atHome/video/WEHome2017Quali.mp4 Latest Qualification Video] <br/> @Home Participations: RoboCup@Home since 2009, RoboCup@Home 2011 (2nd), 2012 (4th), 2013 (2nd), 2014 (1st), 2015 (2nd), 2016 (3rd).
 * '''ZJUPanda@Home''' <br/> [http://www.zju.edu.cn Zhejiang University], China <br/> [http://www.nlict.zju.edu.cn/robocupathome/zjupanda.htm HomePage],[http://www.nlict.zju.edu.cn/robocupathome/2013%20Team%20Description%20Paper.pdf TDP 2013],[http://www.nlict.zju.edu.cn/robocupathome/video/Home2013New.wmv Video 2013] <br/> @Home Participations: China Open 2011(2nd), RoboCup2010, RoboCup 2011, RoboCup 2012.
+
+== SSPL ==
+
+=== A-F ===
+* '''AUPAIR''' <br/> Seoul National University, Korea <br/> [https://bi.snu.ac.kr/Robocup/index.html Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+=== G-L ===
+* '''KameRider''' <br/> Affiliation, Country <br/> [http://openbotics.org/kamerider/ Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+
+=== M-R ===
+
+=== S-Z ===
+* '''SPQReL''' <br/> University of Rome, Italy <br/> [http://tinyurl.com/spqrel Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+* '''ToBI@Pepper''' <br/> Bielefeld University, Germany <br/> [http://www.cit-ec.de/de/ToBI Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+* '''UChile Peppers''' <br/> University of Chile, Chile <br/> [http://robotica-uchile.amtc.cl/pepper-index.html Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+* '''UTS Unleashed!''' <br/> University of Technology Sydney, Australia <br/> [http://utsunleashed.webnode.com Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+
+* '''UvA@Home''' <br/> University of Amsterdam, Netherlands <br/> [http://www.uvahome.nl/ Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
