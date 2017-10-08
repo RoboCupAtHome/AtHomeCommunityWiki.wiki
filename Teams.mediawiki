@@ -147,7 +147,7 @@ list of participations (competition/year)
 === S-Z ===
 * '''SPQReL''' <br/> University of Rome, Italy <br/> [http://tinyurl.com/spqrel Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
 
-* '''ToBI@Pepper''' <br/> Bielefeld University, Germany <br/> [http://www.cit-ec.de/de/ToBI Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+* '''ToBI@Pepper''' <br/> Bielefeld University, Germany <br/> [http://www.cit-ec.de/en/ToBI Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
 
 * '''UChile Peppers''' <br/> University of Chile, Chile <br/> [http://robotica-uchile.amtc.cl/pepper-index.html Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
 
