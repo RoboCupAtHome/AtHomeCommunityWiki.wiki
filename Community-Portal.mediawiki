@@ -16,8 +16,16 @@ When [https://help.github.com/articles/adding-outside-collaborators-to-repositor
 
 To become a collaborator, please request so at [https://github.com/RoboCupAtHome/AtHomeCommunityWiki/issues/1 the Collaborator issue]
 
-=== Community ===
-
 * If you want to add/edit something in this wiki but you are not sure whether it is ok you can discuss it first on the [https://github.com/RoboCupAtHome/AtHomeCommunityWiki/issues issues] of this repository.
-* There is also a [https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Teams list of teams] in RoboCup@Home.
-* You might want to join the [http://www.facebook.com/home.php#/group.php?gid=73573368968&ref=mf RoboCup@Home Facebook Group].
+
+
+== Mailinglists ==
+=== Official Mailing list ===
+The official mailinglist can be reached [http://lists.robocup.org/listinfo.cgi/robocup-athome-robocup.org here]. You can also find the [http://lists.robocup.org/pipermail/robocup-athome-robocup.org/ archives] there.
+
+=== RoboCup Worldwide Mailinglist ===
+If you participate in this league it is also a good idea to join the [https://lists.cc.gatech.edu/mailman/listinfo/robocup-worldwide robocup-worldwide mailing list]. For all mails posted to that list so far, take a look at the [http://lists.cc.gatech.edu/pipermail/robocup-worldwide/ archive].
+
+== Social Networks ==
+* [http://www.facebook.com/groups/robocupathome Facebook Group] 
+* [https://plus.google.com/110215552301602678432 Google+ Page]
