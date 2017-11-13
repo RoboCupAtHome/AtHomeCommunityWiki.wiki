@@ -6,7 +6,7 @@
 
 
 = Upcoming RoboCup Events =
-* [www.robocup2018.org RoboCup 2018] Montreal, Canada
+* [http://www.robocup2018.org RoboCup 2018] Montreal, Canada
 
 = Past RoboCup Events =
 
