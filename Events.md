@@ -1,18 +1,18 @@
 ## **Table of Contents** 
-- [Upcoming RoboCup Events](#--upcoming-robocup-events--)
-- [Past RoboCup Events](#--past-robocup-events--)
-  * [2017](#--2017--)
-  * [2016](#--2016--)
-  * [2015](#--2015--)
-  * [2014](#--2014--)
-  * [2013](#--2013--)
-  * [2012](#--2012--)
-  * [2011](#--2011--)
-  * [2010](#--2010--)
-  * [2009](#--2009--)
-  * [2008](#--2008--)
-  * [2007](#--2007--)
-- [Scientific / Related Events](#--Scientific-/-Related-Events--)
+- [Upcoming RoboCup Events](#upcoming-robocup-events)
+- [Past RoboCup Events](#past-robocup-events)
+  * [2017](#2017)
+  * [2016](#2016)
+  * [2015](#2015)
+  * [2014](#2014)
+  * [2013](#2013)
+  * [2012](#2012)
+  * [2011](#2011)
+  * [2010](#2010)
+  * [2009](#2009)
+  * [2008](#2008)
+  * [2007](#2007)
+- [Scientific / Related Events](#scientific-and-related-events)
 
 
 # **Upcoming RoboCup Events** 
@@ -59,14 +59,14 @@
 
 ##  **2011**
 
-* The [IranOpen 2011] (http://2011.iranopen.ir/)  will take place in Tehran, Iran from the 5th till 9th of April 2011. 
+* The [IranOpen 2011](http://2011.iranopen.ir/)  will take place in Tehran, Iran from the 5th till 9th of April 2011. 
 * The [RoboCup 2011](http://www.robocup2011.org) Istanbul, Turkey.
 <details> <summary>RobocupAtHome Scores 2011</summary>
 <img src="https://github.com/lmmartine/RobocupAtHomeScores/blob/master/RobocupAtHomeScores2011.png"  class="img"></details>
 
 ##  **2010**
 
-* The [RoboCup German Open](http://www.robocup-german-open.de) were held in Magdeburg from the 15th till 18th of April 2010. [Results] (http://www.robocup-german-open.de/results?field_league_value_many_to_one=AtHome).
+* The [RoboCup German Open](http://www.robocup-german-open.de) were held in Magdeburg from the 15th till 18th of April 2010. [Results](http://www.robocup-german-open.de/results?field_league_value_many_to_one=AtHome).
 * The [RoboCup 2010](http://www.robocup2010.org) in Singapore.
 <details> <summary>RobocupAtHome Scores 2010</summary>
 <img src="https://github.com/lmmartine/RobocupAtHomeScores/blob/master/RobocupAtHomeScores2010.png"  class="img"></details>
@@ -107,7 +107,7 @@
 <details> <summary>RobocupAtHome Scores 2007</summary>
 <img src="https://github.com/lmmartine/RobocupAtHomeScores/blob/master/RobocupAtHomeScores2007.png"  class="img"></details>
 
-# **Scientific / Related Events**
+# **Scientific and Related Events**
 
 * [IROS 2010 Workshop](http://www.willowgarage.com/workshops/2010/iros_semantic) '''Semantic Mapping and Autonomous Knowledge Acquisition''' organized by<br />Dirk Holz (Universtiy of Bonn, Germany and Team NimbRo)<br />Tom Duckett (University of Lincoln, GB) and<br />Radu Bogdan Rusu (Willow Garage, USA).
 * [ICRA 2010](http://www.willowgarage.com/mmc10) Mobile Manipulation Challenge, 
