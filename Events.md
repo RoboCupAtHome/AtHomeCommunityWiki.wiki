@@ -17,6 +17,7 @@
 
 # **Upcoming RoboCup Events** 
 * [RoboCup 2018](http://www.robocup2018.org) Montreal, Canada
+* [German Open 20-18](https://robocupgermanopen.de/en) Magdeburgh, Germany
 
 # **Past RoboCup Events** 
 
