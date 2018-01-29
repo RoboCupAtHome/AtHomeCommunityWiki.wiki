@@ -28,6 +28,7 @@
 * The [RoboCup 2017](http://www.robocup2017.org) 25 to 31 July 2017, Nagoya, Japan.
 <details> <summary>RobocupAtHome@OPL Scores 2017</summary>
 <img src="https://github.com/lmmartine/RobocupAtHomeScores/blob/master/RobocupAtHomeScores2017.png"  class="img"></details>
+
 * [RoboCup Asia-Pacific 2017](http://www.robocup-ap2017.org/th/index.php) 12 to 18 December 2017, Bangkok, Thailand
 
 ##  **2016**
