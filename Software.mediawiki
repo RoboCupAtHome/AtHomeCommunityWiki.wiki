@@ -16,12 +16,15 @@ This is a collection of descriptions of software packages, components, and libra
 
 * [http://babel.isa.uma.es/mrpt/index.php/Main_Page The Mobile Robot Programming Toolkit (MRPT)] is a cross-platform C++ library for robotics researchers provided by The Perception and Robotics Research Group at the University of Malaga. It features algorithms in the fields of Simultaneous Localization and Mapping, computer vision, and motion planning. MRPT is free software released under the GPL.
 
+=== Pepper Robot ===
+
+* The [https://github.com/soseazi/pal_pepper AUPAIR package] is a Perception-Action-Learning System (PALs) which is a multi-modular system incorporated with state-of-the-art deep learning techniques.
 
 == Libraries ==
 
 === General frameworks ===
 
-* [http://www.orocos.org/ The Orocos Project] provides some Open Robot Control Software in C++ in form of four libraries for advanced machine and robot control.
+* The [http://www.orocos.org/ Orocos Project] provides some Open Robot Control Software in C++ in form of four libraries for advanced machine and robot control.
 
 === Navigation ===
 
