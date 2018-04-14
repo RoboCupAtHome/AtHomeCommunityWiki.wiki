@@ -83,6 +83,10 @@ See also: [[List of Vision libraries]]
 
 * [http://pnp.dis.uniroma1.it/ Petri Net Plans] Library for defining and executing Petri Net Plans (PNP), including both ROS and NAOqi bridges.
 
+* [https://github.com/KCL-Planning/ROSPlan ROSPlan task planning framework] A framework to bridge PDDL planning and real robots. An example PDDL (GPSR) domain can be found [https://github.com/oscar-lima/mercury_planner_experiments/blob/monarch-robot/domains/gpsr_domain/domain.pddl here]. You will need to put your robot actions in action lib for this software to work. You can find a video with more details [https://www.youtube.com/watch?v=brhIwSMEzdA here]
+
+* [https://github.com/oscar-lima/isr_planning ISR task planning framework] Similar to ROSPlan but modular. This flexibility allows you to reuse components at will and to implement your own planning strategies. This framework is used by the [https://github.com/socrob SocRob team] to perform GPSR test as an alternative to state machines for decision making. If you wish to consult more details you can check a draft of the paper [https://github.com/oscar-lima/isr_planning/blob/kinetic/publication_draft.pdf here].
+
 == Design/Prototyping/Simulation ==
 
 * The [http://msdn.microsoft.com/robotics/ Microsoft Robotics Studio] is a Windows-based environment for academic, hobbyist and commercial developers to easily create robotics applications across a wide variety of hardware.
