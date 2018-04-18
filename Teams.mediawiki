@@ -149,7 +149,7 @@ list of participations (competition/year)
 
 * '''ToBI@Pepper''' <br/> Bielefeld University, Germany <br/> [http://www.cit-ec.de/en/ToBI Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
 
-* '''UChile Peppers''' <br/> University of Chile, Chile <br/> [http://robotica-uchile.amtc.cl/pepper-index.html Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+* '''UChile Peppers''' <br/> University of Chile, Chile <br/> [https://uchile-robotics.github.io/pepper-index.html Website], [https://uchile-robotics.github.io/static/pdf/pepper_robocup/TDPMaqui2017.pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/watch?v=Xj5T6HZuxR0 2017]<br/> @Home participations: since 2017
 
 * '''UTS Unleashed!''' <br/> University of Technology Sydney, Australia <br/> [http://utsunleashed.webnode.com Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
 
