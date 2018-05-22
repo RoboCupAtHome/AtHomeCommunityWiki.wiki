@@ -31,7 +31,7 @@ The OC is responsible for the organization of the competition. Its responsibilit
     * Organize queues during tests
     * Retrieve signed scoresheets and capture scores
     * Compute and publish scores
-    * Get volunteers for writing Team-Leader-meeting logs.
+    * Write (or appoint someone to write) notes of teamleader meetings and make those publicly accessible
     * Distribute Team-Leader-meeting logs.
     * Perform OC tasks stated in the rulebook
     * Any other required logistic activities
