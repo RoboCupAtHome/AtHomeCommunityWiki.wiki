@@ -6,6 +6,10 @@ For convenience, a zip file containing all tables in HTML format is available fo
 
 ## Table of Contents
 - [Citations](https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Scores#Citations)
+- [2018](https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Scores#2018)
+  - [Open Platform League](https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Scores#2018-open-platform-league)
+  - [Social Standard Platform League](https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Scores#2018-social-standard-platform-league)
+  - [Domestic Standard Platform League](https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Scores#2018-domestic-standard-platform-league)
 - [2017](https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Scores#2017)
   - [Open Platform League](https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Scores#open-platform-league)
   - [Social Standard Platform League](https://github.com/RoboCupAtHome/AtHomeCommunityWiki/wiki/Scores#social-standard-platform-league)
@@ -46,7 +50,7 @@ If you refer to the scores in this page, please cite:
 # 2018
 [Download Rulebook](http://www.robocupathome.org/rules/2018_rulebook.pdf?attredirects=0&d=1 "Download")
 
-## Open Platform League
+## 2018 Open Platform League
 
 |   |    Team Name    |  Poster | Speech & Person | Storing Groceries | Help Me Carry | GPSR | Stage 1 | Open Challenge | P&G | Restaurant | EE-GPSR | Stage 2 |   Final   |
 |---|-----------------|:-------:|-----------------|-------------------|---------------|------|---------|:--------------:|-----|------------|---------|---------|-----------|
@@ -59,7 +63,7 @@ If you refer to the scores in this page, please cite:
 | 7 | RoboFei         |  32.50  |       7.5       |         0         |       0       |   1  |  41.00  |                |     |            |         |         |         7 |
 |   | Maximum         |    50   |       200       |        235        |      200      |  250 |   935   |       250      | 350 |     285    |   300   |   2120  |           |
 
-## Social Standard Platform League
+## 2018 Social Standard Platform League
 
 |   |  Team Name  |  Poster | Speech & Person | Cocktail Party | Help Me Carry | GPSR | Stage 1 | Open Challenge | Tour Guide | Restaurant | EE-GPSR | Stage 2 |   Final   |
 |---|-------------|:-------:|-----------------|----------------|---------------|------|---------|:--------------:|------------|------------|---------|---------|-----------|
@@ -74,7 +78,7 @@ If you refer to the scores in this page, please cite:
 | 9 | LIU         |  27.50  |        -        |        5       |       -       |   -  |  32.50  |                |            |            |         |         |         9 |
 |   | Maximum     |    50   |       200       |       270      |      200      |  250 |   930   |       250      |     390    |     285    |   250   |   2105  |           |
 
-## Domestic Standard Platform League
+## 2018 Domestic Standard Platform League
 
 |   |     Team Name     |  Poster | Speech & Person | Storing Groceries | Help Me Carry | GPSR | Stage 1 | Open Challenge | P&G | Restaurant | EE-GPSR | Stage 2 |   Final   |
 |---|-------------------|:-------:|-----------------|-------------------|---------------|------|---------|:--------------:|-----|------------|---------|---------|-----------|
