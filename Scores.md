@@ -1,4 +1,4 @@
-This page contains the historical of RoboCup@Home scores from 2007 to 2017 in descending order (from newer to older).
+This page contains the historical of RoboCup@Home scores from 2007 to 2018 in descending order (from newer to older).
 
 Should you find any error or missing information, please open an issue or write to the Organizing Committee mailing list.
 
@@ -43,6 +43,51 @@ If you refer to the scores in this page, please cite:
 
 [Download bibtex file](files/scores/RobocupAtHomeScores.bib "Download bibtex file")
 
+# 2018
+[Download Rulebook](http://www.robocupathome.org/rules/2018_rulebook.pdf?attredirects=0&d=1 "Download")
+
+## Open Platform League
+
+|   |    Team Name    |  Poster | Speech & Person | Storing Groceries | Help Me Carry | GPSR | Stage 1 | Open Challenge | P&G | Restaurant | EE-GPSR | Stage 2 |   Final   |
+|---|-----------------|:-------:|-----------------|-------------------|---------------|------|---------|:--------------:|-----|------------|---------|---------|-----------|
+| 1 | homer           |   40.0  |      142.5      |         35        |       13      |  30  |  260.50 |       125      |  0  |     125    |    28   |   539   | 1st Place |
+| 2 | Pumas           |  30.63  |       77.5      |        17.5       |       65      |  49  |  239.63 |       99       |  0  |     125    |    35   |   499   | 2nd Place |
+| 3 | TU/e            |  38.75  |       87.5      |         35        |       25      |  43  |  221.25 |       96       |  0  |     75     |    70   |   462   | 3rd Place |
+| 4 | SocRob          |  39.38  |        65       |        17.5       |       65      |  35  |  221.88 |       79       |  -  |      -     |    5    |   306   |         4 |
+| 5 | Happy Robot     |  34.38  |       52.5      |        17.5       |       5       |   5  |  114.38 |                |     |            |         |         |         5 |
+| 6 | Walking Machine |  31.25  |        15       |         -         |       10      |   5  |  61.25  |                |     |            |         |         |         6 |
+| 7 | RoboFei         |  32.50  |       7.5       |         0         |       0       |   1  |  41.00  |                |     |            |         |         |         7 |
+|   | Maximum         |    50   |       200       |        235        |      200      |  250 |   935   |       250      | 350 |     285    |   300   |   2120  |           |
+
+## Social Standard Platform League
+
+|   |  Team Name  |  Poster | Speech & Person | Cocktail Party | Help Me Carry | GPSR | Stage 1 | Open Challenge | Tour Guide | Restaurant | EE-GPSR | Stage 2 |   Final   |
+|---|-------------|:-------:|-----------------|----------------|---------------|------|---------|:--------------:|------------|------------|---------|---------|-----------|
+| 1 | ToBI@Pepper |  39.17  |       123       |       33       |       38      |  73  |  306.17 |       250      |     50     |     60     |   150   |  816.17 | 1st Place |
+| 2 | UTS         |  35.00  |        78       |       33       |       10      |  27  |  183.00 |       178      |     310    |     10     |    10   |  690.93 | 2nd Place |
+| 3 | UChile      |  32.50  |        90       |       20       |       -       |   0  |  142.50 |       150      |     50     |      0     |    -    |  342.20 | 3rd Place |
+| 4 | AUPAIR      |  30.00  |        48       |        0       |       15      |  13  |  106.00 |       142      |     45     |     65     |    0    |  357.57 |         4 |
+| 5 | LyonTech    |  34.17  |        48       |       30       |       -       |   0  |  112.17 |       98       |      0     |      -     |    0    |  210.54 |         5 |
+| 6 | SPQReL      |  40.83  |        40       |        8       |       0       |   0  |  88.83  |                |            |            |         |         |         6 |
+| 7 | Gentlebots  |  37.50  |        43       |        0       |       0       |   0  |  80.50  |                |            |            |         |         |         7 |
+| 8 | CMPepperBot |  36.67  |        0        |        0       |       0       |   0  |  36.67  |                |            |            |         |         |         8 |
+| 9 | LIU         |  27.50  |        -        |        5       |       -       |   -  |  32.50  |                |            |            |         |         |         9 |
+|   | Maximum     |    50   |       200       |       270      |      200      |  250 |   930   |       250      |     390    |     285    |   250   |   2105  |           |
+
+## Domestic Standard Platform League
+
+|   |     Team Name     |  Poster | Speech & Person | Storing Groceries | Help Me Carry | GPSR | Stage 1 | Open Challenge | P&G | Restaurant | EE-GPSR | Stage 2 |   Final   |
+|---|-------------------|:-------:|-----------------|-------------------|---------------|------|---------|:--------------:|-----|------------|---------|---------|-----------|
+| 1 | Hibikino          |  35.00  |        41       |         50        |       23      |  26  |  175.00 |      70.13     |  80 |     10     |    0    |   335   | 1st Place |
+| 2 | Pumas DSPL        |  32.00  |        21       |         20        |       56      |   5  |  134.00 |      60.18     |  80 |      0     |    0    |   274   | 2nd Place |
+| 3 | eR@sers           |  41.00  |        65       |         0         |       5       |  31  |  142.00 |      67.91     |  25 |     30     |    0    |   265   | 3rd Place |
+| 4 | Team Northeastern |  35.00  |        32       |         40        |       0       |  40  |  147.00 |      80.00     |  0  |      0     |    20   |   247   |         4 |
+| 5 | UT Austin         |  39.00  |        17       |         -         |       0       |  23  |  79.00  |      59.65     |  0  |      0     |    10   |   149   |         5 |
+| 6 | Team PNU          |   0.00  |        68       |         10        |       -       |   -  |  78.00  |      0.00      |  -  |      -     |    40   |   118   |         6 |
+| 7 | UNSW@Home         |  34.17  |        28       |         0         |       0       |   0  |  62.17  |                |     |            |         |         |         7 |
+| 8 | RoboCanes         |  30.00  |        15       |         0         |       -       |   -  |  45.00  |                |     |            |         |         |         8 |
+| 9 | UT MIL@Home       |  37.00  |        5        |         0         |       0       |   0  |  42.00  |                |     |            |         |         |         9 |
+|   | Maximum           |    50   |       200       |        250        |      200      |  250 |   950   |       250      | 390 |     285    |   250   |   2125  |           |
 
 # 2017
 [Download Rulebook](http://www.robocupathome.org/rules/2017_rulebook.pdf?attredirects=0&d=1 "Download")
