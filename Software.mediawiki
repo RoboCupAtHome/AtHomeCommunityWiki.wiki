@@ -52,15 +52,15 @@ This is a collection of descriptions of software packages, components, and libra
 |
 |-
 | SocRob
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-|
+| [https://github.com/KCL-Planning/ROSPlan/tree/master/rosplan_knowledge_base rosplan] semantic knowledge base
+| [https://github.com/oarriaga/face_classification b-it-bots face classification]
+| [http://wiki.ros.org/move_base ROS move base]
+| [https://github.com/CMU-Perceptual-Computing-Lab/openpose openpose]
+| custom [https://github.com/oscar-lima/isr_planning/ ISR planning framework]
+| [https://www.nuance.com/mobile/speech-recognition-solutions/vocon-hybrid.html Nuance vocon]
+| [https://github.com/b-it-bots/robocup-at-work/tree/leipzig-2016/mas_common_robotics/mcr_perception/mcr_object_recognition_mean_circle MCR OR mean circle] and [https://pjreddie.com/darknet/yolo/?utm_source=next.36kr.com darknet yolo]
+| Custom (closed source) Natural Language Understanding
+| [https://www.hark.jp/ HARK]
 |-
 | Walking Machine
 | 
