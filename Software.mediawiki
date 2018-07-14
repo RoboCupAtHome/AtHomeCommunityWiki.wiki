@@ -22,8 +22,8 @@ This is a collection of descriptions of software packages, components, and libra
 | Homer
 | [https://gitlab.uni-koblenz.de/robbie/homer_semantic_knowledgebase homer_semantic_knowledgebase] Graph based knowledge representation
 | [https://gitlab.uni-koblenz.de/robbie/homer_mapnav homer_mapping] Hyperparticle SLAM
-| [https://gitlab.uni-koblenz.de/robbie/homer_face_rec homer_face_rec] HyperFace/Joint Face Detection and Alignment Using Multitask Cascaded Convolutional Networks/ Deep Metric Learning
-| [https://gitlab.uni-koblenz.de/robbie/homer_people_following homer_people_following (Joint Operator Detection and Tracking for Person Following from Mobile Platforms) 
+| [https://gitlab.uni-koblenz.de/robbie/homer_face_rec homer_face_rec] HyperFace / Joint Face Detection and Alignment Using Multitask Cascaded Convolutional Networks / Deep Metric Learning
+| [https://gitlab.uni-koblenz.de/robbie/homer_people_following homer_people_following] Joint Operator Detection and Tracking for Person Following from Mobile Platforms 
 | [https://gitlab.uni-koblenz.de/robbie/homer_mapnav homer_navigation]
 | [https://gitlab.uni-koblenz.de/robbie/homer_openpose homer_openpose] Convolutional Pose Machines
 | [https://gitlab.uni-koblenz.de/robbie/homer_actions homer_actions]
