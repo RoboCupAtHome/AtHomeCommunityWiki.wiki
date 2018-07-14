@@ -15,17 +15,19 @@ This is a collection of descriptions of software packages, components, and libra
 ! Object recognition
 ! Text-based interface
 ! Sound source localization
+! Speech Synthesis
 |-
 | Homer
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
+| [https://gitlab.uni-koblenz.de/robbie/homer_mapnav homer_mapping] Hyperparticle SLAM / [https://gitlab.uni-koblenz.de/robbie/homer_semantic_knowledgebase homer_semantic_knowledgebase] Graph based knowledge representation
+| [https://gitlab.uni-koblenz.de/robbie/homer_face_rec homer_face_rec] HyperFace/Joint Face Detection and Alignment Using Multitask Cascaded Convolutional Networks/ Deep Metric Learning
+| [https://gitlab.uni-koblenz.de/robbie/homer_mapnav homer_navigation]
+| [https://gitlab.uni-koblenz.de/robbie/homer_openpose homer_openpose] Convolutional Pose Machines
+| [https://gitlab.uni-koblenz.de/robbie/homer_actions homer_actions]
+| Nuance VoCon / [https://gitlab.uni-koblenz.de/robbie/homer_deepspeech homer_deepspeech]
+| [https://gitlab.uni-koblenz.de/robbie/homer_homenet homer_home_net] [https://gitlab.uni-koblenz.de/robbie/homer_mask_rcc homer_mask_rcnn] [https://gitlab.uni-koblenz.de/robbie/homer_yolo homer_yolo] [https://gitlab.uni-koblenz.de/robbie/homer_object_recognition homer_object_recognition (feature based)]
+| [https://gitlab.uni-koblenz.de/robbie/homer_gui homer_gui] [https://gitlab.uni-koblenz.de/robbie/homer_webinterface homer_webinterface] 
+| [https://gitlab.uni-koblenz.de/robbie/homer_matrix_creator homer_matrix_creator]  / Hark
+| [https://gitlab.uni-koblenz.de/robbie/homer_tts homer_tts] (Wrappers for Mary TTS, festival, pico)
 |-
 | PUMAS
 | 
@@ -37,6 +39,7 @@ This is a collection of descriptions of software packages, components, and libra
 | 
 | 
 | 
+|
 |-
 | TechUnited
 | [https://github.com/tue-robotics/ed ED]
@@ -50,6 +53,7 @@ This is a collection of descriptions of software packages, components, and libra
 + [https://github.com/tue-robotics/conversation_engine conversation_engine] + [https://github.com/tue-robotics/grammar_parser grammar_parser, using fCGFs]
 | [https://github.com/tue-robotics/matrix_creator_ros Matrix_creator_ros]
 |
+|
 |-
 | SocRob
 | [https://github.com/KCL-Planning/ROSPlan/tree/master/rosplan_knowledge_base rosplan] semantic knowledge base
@@ -61,6 +65,7 @@ This is a collection of descriptions of software packages, components, and libra
 | [https://github.com/b-it-bots/robocup-at-work/tree/leipzig-2016/mas_common_robotics/mcr_perception/mcr_object_recognition_mean_circle MCR OR mean circle] and [https://pjreddie.com/darknet/yolo/?utm_source=next.36kr.com darknet yolo]
 | Custom (closed source) Natural Language Understanding
 | [https://www.hark.jp/ HARK]
+|
 |-
 | Walking Machine
 | 
@@ -83,6 +88,7 @@ This is a collection of descriptions of software packages, components, and libra
 | 
 | 
 |
+|
 |-
 | Happy Robot
 | 
@@ -93,6 +99,7 @@ This is a collection of descriptions of software packages, components, and libra
 | 
 | 
 | 
+|
 |}
 
 == Toolkits ==
