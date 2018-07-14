@@ -3,6 +3,53 @@ This is a collection of descriptions of software packages, components, and libra
 {| __TOC__
  |}
 
+== Team software overview ==
+{| class="wikitable"
+! 
+! World Modelling
+! Face recognition
+! Navigation
+! Pose recognition
+! Action Planning
+! Speech recognition
+! Object recognition
+! Text-based interface
+! Sound source localization
+|-
+| Homer
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| PUMAS
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|-
+| TechUnited
+| [https://github.com/tue-robotics/ed ED]
+| [https://github.com/tue-robotics/image_recognition/tree/master/openface_ros OpenFace]
+| [https://github.com/tue-robotics/cb_base_navigation CB_base_navigation] with ROS move_base
+| [https://github.com/tue-robotics/image_recognition/tree/master/openpose_ros OpenPose]
+| [https://github.com/tue-robotics/action_server action_server]
+| [https://github.com/tue-robotics/dragonfly_speech_recognition Dragonfly]
+| [https://github.com/tue-robotics/image_recognition/tree/master/tensorflow_ros Retrained inceptionV3]
+| [https://github.com/tue-robotics/telegram_ros Telegram_ros]
++ [https://github.com/tue-robotics/conversation_engine conversation_engine] + [https://github.com/tue-robotics/grammar_parser grammar_parser, using fCGFs]
+| [https://github.com/tue-robotics/matrix_creator_ros Matrix_creator_ros]
+|}
 
 == Toolkits ==
 
