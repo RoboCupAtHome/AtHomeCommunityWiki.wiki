@@ -7,6 +7,7 @@ This is a collection of descriptions of software packages, components, and libra
 {| class="wikitable"
 ! 
 ! World Modelling
+! Mapping
 ! Face recognition
 ! Navigation
 ! Pose recognition
@@ -18,7 +19,8 @@ This is a collection of descriptions of software packages, components, and libra
 ! Speech Synthesis
 |-
 | Homer
-| [https://gitlab.uni-koblenz.de/robbie/homer_mapnav homer_mapping] Hyperparticle SLAM / [https://gitlab.uni-koblenz.de/robbie/homer_semantic_knowledgebase homer_semantic_knowledgebase] Graph based knowledge representation
+| [https://gitlab.uni-koblenz.de/robbie/homer_semantic_knowledgebase homer_semantic_knowledgebase] Graph based knowledge representation
+| [https://gitlab.uni-koblenz.de/robbie/homer_mapnav homer_mapping] Hyperparticle SLAM
 | [https://gitlab.uni-koblenz.de/robbie/homer_face_rec homer_face_rec] HyperFace/Joint Face Detection and Alignment Using Multitask Cascaded Convolutional Networks/ Deep Metric Learning
 | [https://gitlab.uni-koblenz.de/robbie/homer_mapnav homer_navigation]
 | [https://gitlab.uni-koblenz.de/robbie/homer_openpose homer_openpose] Convolutional Pose Machines
@@ -31,6 +33,7 @@ This is a collection of descriptions of software packages, components, and libra
 |-
 | PUMAS
 | 
+|
 | 
 | 
 | 
@@ -43,6 +46,7 @@ This is a collection of descriptions of software packages, components, and libra
 |-
 | TechUnited
 | [https://github.com/tue-robotics/ed ED]
+|
 | [https://github.com/tue-robotics/image_recognition/tree/master/openface_ros OpenFace]
 | [https://github.com/tue-robotics/cb_base_navigation CB_base_navigation] with ROS move_base
 | [https://github.com/tue-robotics/image_recognition/tree/master/openpose_ros OpenPose]
@@ -57,6 +61,7 @@ This is a collection of descriptions of software packages, components, and libra
 |-
 | SocRob
 | [https://github.com/KCL-Planning/ROSPlan/tree/master/rosplan_knowledge_base rosplan] semantic knowledge base
+|
 | [https://github.com/oarriaga/face_classification b-it-bots face classification]
 | [http://wiki.ros.org/move_base ROS move base]
 | [https://github.com/CMU-Perceptual-Computing-Lab/openpose openpose]
@@ -69,6 +74,7 @@ This is a collection of descriptions of software packages, components, and libra
 |-
 | Walking Machine
 | 
+|
 | 
 | 
 | 
@@ -80,6 +86,7 @@ This is a collection of descriptions of software packages, components, and libra
 |-
 | RoboFei
 | 
+|
 | 
 | 
 | 
@@ -92,6 +99,7 @@ This is a collection of descriptions of software packages, components, and libra
 |-
 | Happy Robot
 | 
+|
 | 
 | 
 | 
