@@ -49,6 +49,50 @@ This is a collection of descriptions of software packages, components, and libra
 | [https://github.com/tue-robotics/telegram_ros Telegram_ros]
 + [https://github.com/tue-robotics/conversation_engine conversation_engine] + [https://github.com/tue-robotics/grammar_parser grammar_parser, using fCGFs]
 | [https://github.com/tue-robotics/matrix_creator_ros Matrix_creator_ros]
+|
+|-
+| SocRob
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|
+|-
+| Walking Machine
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|
+|-
+| RoboFei
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+|
+|-
+| Happy Robot
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |}
 
 == Toolkits ==
