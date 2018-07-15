@@ -57,7 +57,7 @@ If needed, new columns can be added
 | [https://github.com/tue-robotics/image_recognition/tree/master/openface_ros OpenFace]
 |
 | [https://github.com/tue-robotics/cb_base_navigation CB_base_navigation] with ROS move_base
-| [https://github.com/tue-robotics/image_recognition/tree/master/openpose_ros OpenPose]
+| [https://github.com/tue-robotics/image_recognition/tree/master/openpose_ros openpose_ros]
 | [https://github.com/tue-robotics/action_server action_server]
 | [https://github.com/tue-robotics/dragonfly_speech_recognition Dragonfly]
 | [https://github.com/tue-robotics/image_recognition/tree/master/tensorflow_ros Retrained inceptionV3]
