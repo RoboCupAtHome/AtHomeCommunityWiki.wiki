@@ -4,6 +4,7 @@ This is a collection of descriptions of software packages, components, and libra
  |}
 
 == Team software overview ==
+If needed, new columns can be added
 {| class="wikitable"
 ! 
 ! World Modelling
@@ -18,6 +19,7 @@ This is a collection of descriptions of software packages, components, and libra
 ! Text-based interface
 ! Sound source localization
 ! Speech Synthesis
+! Manipulation planning
 |-
 | Homer
 | [https://gitlab.uni-koblenz.de/robbie/homer_semantic_knowledgebase homer_semantic_knowledgebase] Graph based knowledge representation
@@ -32,11 +34,13 @@ This is a collection of descriptions of software packages, components, and libra
 | [https://gitlab.uni-koblenz.de/robbie/homer_gui homer_gui] [https://gitlab.uni-koblenz.de/robbie/homer_webinterface homer_webinterface] 
 | [https://gitlab.uni-koblenz.de/robbie/homer_matrix_creator homer_matrix_creator]  / Hark
 | [https://gitlab.uni-koblenz.de/robbie/homer_tts homer_tts] (Wrappers for Mary TTS, festival, pico)
+|
 |-
 | PUMAS
 | 
 |
 |
+| 
 | 
 | 
 | 
@@ -60,7 +64,8 @@ This is a collection of descriptions of software packages, components, and libra
 | [https://github.com/tue-robotics/telegram_ros Telegram_ros]
 + [https://github.com/tue-robotics/conversation_engine conversation_engine] + [https://github.com/tue-robotics/grammar_parser grammar_parser, using fCGFs]
 | [https://github.com/tue-robotics/matrix_creator_ros Matrix_creator_ros]
-|
+| [https://github.com/tue-robotics/amigo_moveit_config MoveIt!] + [https://github.com/tue-robotics/ed_moveit ed_moveit]
+| 
 |
 |-
 | SocRob
@@ -76,6 +81,7 @@ This is a collection of descriptions of software packages, components, and libra
 | Custom (closed source) Natural Language Understanding
 | [https://www.hark.jp/ HARK]
 |
+|
 |-
 | Walking Machine
 | 
@@ -85,6 +91,7 @@ This is a collection of descriptions of software packages, components, and libra
 | 
 | 
 | 
+|
 | 
 | 
 | 
@@ -103,6 +110,7 @@ This is a collection of descriptions of software packages, components, and libra
 | 
 |
 |
+|
 |-
 | Happy Robot
 | 
@@ -113,6 +121,7 @@ This is a collection of descriptions of software packages, components, and libra
 | 
 | 
 | 
+|
 | 
 | 
 |
