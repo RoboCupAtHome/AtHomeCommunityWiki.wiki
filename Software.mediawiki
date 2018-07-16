@@ -70,9 +70,9 @@ If needed, new columns can be added
 |-
 | SocRob
 | [https://github.com/KCL-Planning/ROSPlan/tree/master/rosplan_knowledge_base rosplan] semantic knowledge base
-|
+| [http://wiki.ros.org/gmapping gmapping] and [https://github.com/googlecartographer/cartographer_ros cartographer]
 | [https://github.com/oarriaga/face_classification b-it-bots face classification]
-|
+| [https://github.com/socrob/HumanAwareness HumanAwareness], [https://github.com/socrob/bayes_people_tracker bayes_people_tracker], [https://github.com/socrob/spencer_people_tracking spencer_people_tracking], [https://github.com/socrob/bayestracking bayestracking]
 | [http://wiki.ros.org/move_base ROS move base]
 | [https://github.com/CMU-Perceptual-Computing-Lab/openpose openpose]
 | custom [https://github.com/oscar-lima/isr_planning/ ISR planning framework]
@@ -80,8 +80,8 @@ If needed, new columns can be added
 | [https://github.com/b-it-bots/robocup-at-work/tree/leipzig-2016/mas_common_robotics/mcr_perception/mcr_object_recognition_mean_circle MCR OR mean circle] and [https://pjreddie.com/darknet/yolo/?utm_source=next.36kr.com darknet yolo]
 | Custom (closed source) Natural Language Understanding
 | [https://www.hark.jp/ HARK]
-|
-|
+| [http://espeak.sourceforge.net/ espeak]
+| [https://github.com/b-it-bots/robocup-at-work/tree/leipzig-2016/mas_industrial_robotics/mir_manipulation/mir_pregrasp_planning simple pregrasp planner] and [https://moveit.ros.org/ moveit]
 |-
 | Walking Machine
 | 
