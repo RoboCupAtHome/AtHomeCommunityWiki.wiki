@@ -38,10 +38,10 @@ If needed, new columns can be added
 |-
 | PUMAS
 | 
-|
+|[http://wiki.ros.org/gmapping gmapping] 
 |
 | 
-| 
+|[https://github.com/RobotJustina/JUSTINA/tree/develop/catkin_ws/src/navigation PUMAS navigation] A* for path planning, obstacle avoidance using the kinect sensor and path tracking with non linear control. 
 | 
 | 
 | 
