@@ -83,6 +83,20 @@ If needed, new columns can be added
 | [http://espeak.sourceforge.net/ espeak]
 | [https://github.com/b-it-bots/robocup-at-work/tree/leipzig-2016/mas_industrial_robotics/mir_manipulation/mir_pregrasp_planning simple pregrasp planner] and [https://moveit.ros.org/ moveit]
 |-
+| ToBI
+| [https://github.com/CentralLabFacilities/knowledge_base.git knowledge base]
+| [http://wiki.ros.org/gmapping gmapping] 
+| 
+| 
+| [http://wiki.ros.org/move_base ROS move base]
+| [https://github.com/CentralLabFacilities/openpose_ros.git openpose ros wrapper]
+| [https://github.com/CentralLabFacilities/bonsai.git Bonsai]
+| [https://github.com/cmusphinx/pocketsphinx Pocketsphinx]
+| [https://github.com/CentralLabFacilities/object_recognition.git Object Rec Pipeline] using tensorflow
+| 
+| Naoqi
+| Naoqi
+|-
 | Walking Machine
 | 
 |
