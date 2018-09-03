@@ -8,7 +8,7 @@ In this page you will find most of the Team Description Papers of participant te
 - [RoboFEI@Home](files/tdp/2018-opl-robofeiathome.pdf)
 - [SocRob](files/tdp/2018-opl-socrob.pdf)
 - [TechUnited Eindhoven](files/tdp/2018-opl-techunited_eindhoven.pdf)
-- [WalkingMachine](files/tdp/2017-opl-walkingmachine.pdf)
+- [WalkingMachine](files/tdp/2018-opl-walkingmachine.pdf)
 
 ### SSPL
 - [AUPAIR](files/tdp/2018-sspl-aupair.pdf)
