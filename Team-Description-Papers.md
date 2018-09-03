@@ -1,8 +1,29 @@
 In this page you will find most of the Team Description Papers of participant teams in RoboCup @Home.
 
 ## 2018
+### OPL
+- [homer@UniKoblenz](files/tdp/2018-opl-homeratunikoblenz.pdf)
+- [KIT Happy Robot](files/tdp/2018-opl-kit_happy_robot.pdf)
+- [Pumas](files/tdp/2018-opl-pumas.pdf)
+- [RoboFEI@Home](files/tdp/2018-opl-robofeiathome.pdf)
+- [SocRob](files/tdp/2018-opl-socrob.pdf)
+- [TechUnited Eindhoven](files/tdp/2018-opl-techunited_eindhoven.pdf)
+- [WalkingMachine](files/tdp/2017-opl-walkingmachine.pdf)
+
 ### SSPL
-- [ToBI Team of Bielefeld](https://pub.uni-bielefeld.de/record/2914820)
+- [AUPAIR](files/tdp/2018-sspl-aupair.pdf)
+- [CMPepperBot](files/tdp/2018-sspl-cmpepperbot.pdf)
+- [Gentlebots](files/tdp/2018-sspl-gentlebots.pdf)
+- [LiU@HomeWreckers](files/tdp/2018-sspl-liuathomewreckers.pdf)
+- [LyonTech](files/tdp/2018-sspl-lyontech.pdf)
+- [SPQReL](files/tdp/2018-sspl-spqrel.pdf)
+- [ToBI@Pepper](files/tdp/2018-sspl-tobiatpepper.pdf)
+- [UChile Peppers](files/tdp/2018-sspl-uchile_peppers.pdf)
+- [UTS Unleashed!](files/tdp/2018-sspl-uts_unleashed_.pdf)
+
+### DSPL
+- ~None available~
+
 
 ## 2017
 ### OPL
