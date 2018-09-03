@@ -134,7 +134,7 @@ In this page you will find most of the Team Description Papers of participant te
 - Donaxi@Home
 - Dong Yang
 - eR@sers
-- Golem
+- [Golem](files/tdp/2012-golem.pdf)
 - Homer@UniKoblenz
 - Markovito
 - MRL
@@ -155,7 +155,7 @@ In this page you will find most of the Team Description Papers of participant te
 - BORG
 - CAMBADA
 - eR@sers
-- Golem
+- [Golem](files/tdp/2011-golem.pdf)
 - Homer@UniKoblenz
 - Markovito
 - MRL
