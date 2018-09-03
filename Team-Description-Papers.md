@@ -1,5 +1,9 @@
 In this page you will find most of the Team Description Papers of participant teams in RoboCup @Home.
 
+## 2018
+### SSPL
+- [ToBI Team of Bielefeld](https://pub.uni-bielefeld.de/record/2914820)
+
 ## 2017
 ### OPL
 - [Alle @Home](files/tdp/2017-opl-alle_athome.pdf)
@@ -13,7 +17,7 @@ In this page you will find most of the Team Description Papers of participant te
 - [RT Lions](files/tdp/2017-opl-rt_lions.pdf)
 - [TechUnited Eindhoven](files/tdp/2017-opl-techunited_eindhoven.pdf)
 - [Tinker](files/tdp/2017-opl-tinker.pdf)
-- [ToBI (Team of Bielefeld)](files/tdp/2017-opl-tobi.pdf)
+- [ToBI Team of Bielefeld](https://pub.uni-bielefeld.de/record/2910592)
 - [UChile Homebreakers](files/tdp/2017-opl-uchile_homebreakers.pdf)
 - [Walking Machine](files/tdp/2017-opl-walking_machine.pdf)
 - [WrightEagle](files/tdp/2017-opl-wrighteagle.pdf)
