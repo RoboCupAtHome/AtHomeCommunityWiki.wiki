@@ -2,6 +2,7 @@
 - [Upcoming RoboCup Events](#upcoming-robocup-events)
 - [Upcoming Scientific / Related Events](#upcoming-scientific-and-related-events)
 - [Past RoboCup Events](#past-robocup-events)
+  * [2018](#2018)
   * [2017](#2017)
   * [2016](#2016)
   * [2015](#2015)
@@ -18,15 +19,20 @@
 
 # **Upcoming RoboCup Events** 
 
-* [Iran Open 2018](http://2018.iranopen.ir) 3 to 7 April 2018, Tehran, Iran
-* [German Open 2018](https://robocupgermanopen.de/en) 27 to 29 April 2018, Magdeburgh, Germany
-* [RoboCup 2018](http://www.robocup2018.org) 16 to 22 June 2018, Montreal, Canada
+* [German Open 2019](https://robocupgermanopen.de/en) 3 to 5 May 2019, Magdeburgh, Germany
+* [RoboCup 2019](https://2019.robocup.org/) 2 to 8 July 2019, Sydney, Australia
 
 # **Upcoming Scientific and Related Events** 
 
 * [Hackathon on the Pepper robot 2018](https://www.ald.softbankrobotics.com/en/hackathon2018) 23 to 25 March 2018, Paris, France
 
 # **Past RoboCup Events** 
+
+##  **2018**
+
+* [Iran Open 2018](http://2018.iranopen.ir) 3 to 7 April 2018, Tehran, Iran
+* [German Open 2018](https://robocupgermanopen.de/en) 27 to 29 April 2018, Magdeburgh, Germany
+* [RoboCup 2018](http://www.robocup2018.org) 16 to 22 June 2018, Montreal, Canada
 
 ##  **2017**
 
