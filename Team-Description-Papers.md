@@ -1,5 +1,43 @@
 In this page you will find most of the Team Description Papers of participant teams in RoboCup @Home.
 
+## 2019
+### DSPL
+- [Austin Villa@Home](files/tdp/2019-dspl-austin_villa.pdf)
+- [b-it-bots`*`](files/tdp/2019-dspl-b-it-bots.pdf)
+- [eR@sers](files/tdp/2019-dspl-erasers.pdf)
+- [Hibikino-Musashi@Home](files/tdp/2019-dspl-hibikino-musashiathome.pdf)
+- [ORIon](files/tdp/2019-dspl-orion.pdf)
+- [PUMAS-DSPL](files/tdp/2019-dspl-pumas_dspl.pdf)
+- [RoboCanes-VISAGE](files/tdp/2019-dspl-robocanes-visage.pdf)
+- [Team Northeastern](files/tdp/2019-dspl-team_northeastern.pdf)
+- [Tech-United Eindhoven](files/tdp/2019-dspl-techunited_eindhoven.pdf)
+- [Tidyboy](files/tdp/2019-dspl-tidyboy.pdf)
+- [UNSW@Home](files/tdp/2019-dspl-unsw.pdf)
+
+### OPL
+- [Australian Centre for Robotic Vision](files/tdp/2019-opl-australian_centre_for_robotic_vision.pdf)
+- [CATIE Robotics](files/tdp/2019-opl-catie_robotics.pdf)
+- [homer@UniKoblenz](files/tdp/2019-opl-homeratunikoblenz.pdf)
+- [KameRider OPL](files/tdp/2019-opl-kamerider_opl.pdf)
+- [Pumas](files/tdp/2019-opl-pumasathome.pdf)
+- [RoboFEI@Home](files/tdp/2019-opl-robofeiathome.pdf)
+- [RT Lions](files/tdp/2019-opl-rt_lions.pdf)
+- [Tinker](files/tdp/2019-opl-tinker.pdf)
+- [Walking Machine](files/tdp/2019-opl-walkingmachine.pdf)
+
+### SSPL
+- [KameRider SSPL](files/tdp/2019-sspl-kamerider_sspl.pdf)
+- [LiU@HomeWreckers](files/tdp/2019-sspl-liuathomewreckers.pdf)
+- [LyonTech](files/tdp/2019-sspl-lyontech.pdf)
+- [SinfonIA Pepper](files/tdp/2019-sspl-sinfonia_pepper.pdf)
+- [ToBI (Team Of Bielefeld)`*`](files/tdp/2019-sspl-tobi.pdf)
+- [Uchile Pepper](files/tdp/2019-sspl-uchile_peppers.pdf)
+- [UTS Unleashed](files/tdp/2019-sspl-uts_unleashed_.pdf)
+
+Teams marked with an asterisk (`*`) attained qualification but waivered participation
+
+
+
 ## 2018
 ### OPL
 - [homer@UniKoblenz](files/tdp/2018-opl-homeratunikoblenz.pdf)
