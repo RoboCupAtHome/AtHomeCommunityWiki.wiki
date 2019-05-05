@@ -6,6 +6,8 @@ Here, you'll find tips and tricks to take into account with this competition out
 * The referees's may have an accent when speaking English. RoboCup is an world wide competition after all.
 * The organisation works hard to have a proper network, but with 2000 people on the same connection, it may crap out occasionally. If you rely on an internet connection, reconsider that. E.g. have your git server mirrored locally etc.
 * A wireless E-stop is very very handy to have. But make sure it can deal with WiFi as background noise AND other wireless E-stops being on potentially the same frequencies.
-* When your robot is E-stopped, you want to have it back to go ASAP. Don't just kill your software. 
-	* When you cut power to the wheel motors for example, keep the encoders going so your robot can still use odometry to know where it is. 
-	* Don't just cut power to your arm motors: your arm going limp is actually unsafe, you might drop something. How to do this safely dependss very much on the hardware of course. 
+* When your robot is E-stopped, you want to have it back to go ASAP. Don't just kill your software. Ideally, it becomes a pause-button. 
+	* When you cut power to the wheel motors for example, keep the encoders going so your robot can still use odometry to know where you are pushing it to. 
+	* Don't just cut power to your arm motors: your arm going limp is actually unsafe, you might drop something. How to do this safely depends very much on the hardware of course. 
+* If your robot runs on batteries, it may be very handy to be able to hot-swap them. The [AMIGO](http://roboticopenplatform.org/wiki/AMIGO) robot uses batteries for a cordless drill that can be hotswapped, giving it all-day run time without being plugged in as long as people change the batteries when the robots asks to.
+* Let your robot tell out loud when the batteries are going low. 
