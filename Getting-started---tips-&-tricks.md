@@ -9,5 +9,5 @@ Here, you'll find tips and tricks to take into account with this competition out
 * When your robot is E-stopped, you want to have it back to go ASAP. Don't just kill your software. Ideally, it becomes a pause-button. 
 	* When you cut power to the wheel motors for example, keep the encoders going so your robot can still use odometry to know where you are pushing it to. 
 	* Don't just cut power to your arm motors: your arm going limp is actually unsafe, you might drop something. How to do this safely depends very much on the hardware of course. 
-* If your robot runs on batteries, it may be very handy to be able to hot-swap them. The [AMIGO](http://roboticopenplatform.org/wiki/AMIGO) robot uses batteries for a cordless drill that can be hotswapped, giving it all-day run time without being plugged in as long as people change the batteries when the robots asks to.
+* If your robot runs on batteries, it may be very handy to be able to hot-swap them. The [AMIGO](http://roboticopenplatform.org/wiki/AMIGO) robot uses 4 batteries from a cordless drill that can be hot-swapped individualy, giving it all-day run time without being plugged in as long as people change the batteries when the robots asks to.
 * Let your robot tell out loud when the batteries are going low. 
