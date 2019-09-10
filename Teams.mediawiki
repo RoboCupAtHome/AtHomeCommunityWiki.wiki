@@ -32,7 +32,7 @@ list of participations (competition/year)
 === S-Z ===
 * '''Team Northeastern''' <br/> Northeastern University, EE.UU <br/> [http://robot.neu.edu/frasier Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/watch?v=LtnKF6GAniQ 2017]<br/> @Home participations: since 2017
 
-* '''Tech United DSPL''' <br/> Eindhoven University of Technology, The Netherlands<br/> [https://github.com/tue-robotics Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
+* '''Tech United DSPL''' <br/> Eindhoven University of Technology, The Netherlands<br/> [https://github.com/tue-robotics Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: RoboCup 2017 (9th), German Open 2019 (2nd), RoboCup 2019 (1st)
 
 * '''Tritons-SPL''' <br/> University of California, EE.UU <br/> [http://....html Website], [http://.....pdf TDP 2017]<br/> Qualification Videos: [https://www.youtube.com/.... 2017]<br/> @Home participations: since 2017
 
