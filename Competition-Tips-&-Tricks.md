@@ -7,7 +7,7 @@ RoboCup can be hectic and stressful. Make sure you have easy to read tools wheth
 Visit the repository for last year's competition to get a better idea of what to expect: https://github.com/RoboCupAtHome/Sydney2019
 ### Venue
 The venue is always noisy. Do not only test your speech recognition and speakers in quiet labs. See here for an example setup: https://github.com/Slothologist/MasterThesis/blob/master/thesis_template/thesis.pdf (see p. 47-52). 
-Make sure you robot can get over some bumps. Especially the team area is typically riddled with cables; your robot will need to drive around there to get to the arena. Doesn't necessarily need to be autonomous, but not go on E-stop because of a small bump.
+Make sure your robot can get over some bumps. Especially the team area is typically riddled with cables; your robot will need to drive around there to get to the arena. Doesn't necessarily need to be autonomous, but not go on E-stop because of a small bump.
 ### Network
 Do not rely on the network in the arena or in the team area. Monitor and reduce network traffic of your robot beforehand. Setup local gits for your team.
 ### Expected Robot Behavior
