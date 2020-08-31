@@ -236,6 +236,8 @@ See also: [[List of Vision libraries]]
 
 * [https://github.com/socrob/mbot_simulation_environments ISR Gazebo Simulated apartment] Provides with an apartment like environment simulation, using Gazebo 7 and Ubuntu 16.04. It has proper collision models, inertia and some objects borrowed from IPA like pizza, applejuice, etc. It also has a standing person as a model such that you can perform face detection, etc., unfortunately the actor is static and can only move in Gazebo 8, so this feature is not yet there. Simulator was brought to you by Institute for Systems and Robotics (ISR) Lisboa.
 
+* [https://sites.google.com/view/robocup-athome-sim/home RoboCup@Home Simulation] is a region-level competition, which has been held at RoboCup Japan Open and will be held at RoboCup Asia Pacific (RCAP) 2020. The Unity-based simulator provides the 3D models of environments and the Toyota HSR, which is compatible with ROS.  
+
 == Base Systems ==
 ;[http://fedoraproject.org/wiki/SIGs/Robotics Fedora Robotics SIG]
 :The SIG is an effort to make Fedora capable to run out-of-the-box on a variety of robots and come with many packages of software relevant in robotics. An integrated simulation environment is one of the first goals. The SIG is lead by Tim Niemueller of the AllemaniACs Robocup Team.
