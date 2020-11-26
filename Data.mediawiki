@@ -1,4 +1,4 @@
-This is a collection of descriptions of commonly used data formats and links to such data (e.g. sensor logs, maps).
+This is a collection of descriptions of commonly used data formats and links to such data (e.g. sensor logs, maps, images, audio).
 
 {| __TOC__
  |}
@@ -15,10 +15,16 @@ This is a collection of descriptions of commonly used data formats and links to 
 * The University of Osnabrueck has started a [http://kos.informatik.uni-osnabrueck.de/3Dscans 3D-scan repository] providing data sets for Simultaneous Localization and Mapping with all six degrees of freedom and the construction of 3D maps.
 
 
-[[Category:Data]][[Category:Overview]]
+=== Object Recognition ===
+
+* [https://sites.google.com/diag.uniroma1.it/robocupathome-objects/home RoboCup@Home-Objects] dataset with 197K images grouped in 8 top level categories and 180 lower level categories, with objects relevant for RoboCup@Home competitions.
+
 
 === Speech Recognition ===
 
 * [http://www.speech.cs.cmu.edu/sphinx/models/ Sphinx-Model] has been trained using 140 hours of 1996 and 1997 hub4 training data.
 
 * [http://sag.art.uniroma2.it/demo-software/huric/ HuRIC] (Human Robot Interaction Corpus) is an annotated spoken corpus for human-robot interaction, specially focused on domestic and service robots and collected also during RoboCup@Home 2013.
+
+
+[[Category:Data]][[Category:Overview]]
