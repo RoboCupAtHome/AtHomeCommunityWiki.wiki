@@ -6,7 +6,7 @@ RoboCup@Home is one of several leagues within [http://www.robocup.org RoboCup]. 
 
 === Official Homepage ===
 
-There is an official homepage of the RoboCup@Home league at [http://www.robocupathome.org/ http://www.robocupathome.org/]. You can find general information on RoboCup@Home there as well as the latest version of the [[Rules|rulebook]] for the competition.
+There is an official homepage of the RoboCup@Home league at [https://athome.robocup.org https://athome.robocup.org]. You can find general information on RoboCup@Home there as well as the latest version of the [[Rules|rulebook]] for the competition.
 
 
 === Official Wiki ===
