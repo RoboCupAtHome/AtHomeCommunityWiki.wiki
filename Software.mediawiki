@@ -1,7 +1,6 @@
 This is a collection of descriptions of software packages, components, and libraries that may be used in RoboCup@Home.
 
-{| __TOC__
- |}
+{| __TOC__|}
 
 == Team software overview ==
 If needed, new columns can be added
@@ -66,7 +65,6 @@ If needed, new columns can be added
 | [https://github.com/tue-robotics/matrix_creator_ros Matrix_creator_ros]
 | [https://github.com/tue-robotics/amigo_moveit_config MoveIt!] + [https://github.com/tue-robotics/ed_moveit ed_moveit]
 | 
-|
 |-
 | SocRob
 | [https://github.com/KCL-Planning/ROSPlan/tree/master/rosplan_knowledge_base rosplan] semantic knowledge base
@@ -96,6 +94,7 @@ If needed, new columns can be added
 | 
 | Naoqi
 | Naoqi
+|
 |-
 | Walking Machine
 | 
@@ -109,6 +108,7 @@ If needed, new columns can be added
 | 
 | 
 | 
+|
 |
 |-
 | RoboFei
@@ -139,6 +139,22 @@ If needed, new columns can be added
 | 
 | 
 |
+|
+|-
+| RoboBreizh
+| [https://github.com/RoboBreizh-RoboCup-Home/manager_pepper manager_pepper]
+| Octomap, see [https://github.com/RoboBreizh-RoboCup-Home/navigation_pepper navigation_pepper ]
+| YuNet, see [https://github.com/RoboBreizh-RoboCup-Home/perception_pepper perception_pepper]
+| 
+| [https://github.com/RoboBreizh-RoboCup-Home/navigation_pepper navigation_pepper ]
+| MoveNet Multipose + MoveNet Lightning, see [https://github.com/RoboBreizh-RoboCup-Home/perception_pepper perception_pepper]
+| PetriNetPlans, see [https://github.com/RoboBreizh-RoboCup-Home/manager_pepper manager_pepper]
+| Vosk 1.5 + Kaldi, see [https://github.com/RoboBreizh-RoboCup-Home/dialog_pepper dialog_pepper]
+| YOLOV8 + MobileNetV3, see [https://github.com/RoboBreizh-RoboCup-Home/perception_pepper perception_pepper]
+| [https://github.com/RoboBreizh-RoboCup-Home/tablet_pepper tablet_pepper]
+| 
+|
+|
 |}
 
 == Toolkits ==
@@ -156,6 +172,8 @@ If needed, new columns can be added
 === Pepper Robot ===
 
 * The [https://github.com/soseazi/pal_pepper AUPAIR package] is a Perception-Action-Learning System (PALs) which is a multi-modular system incorporated with state-of-the-art deep learning techniques.
+
+* The [https://github.com/RoboBreizh-RoboCup-Home/pepper_os_humble pepper_os_humble cross-compilation toolkit] is a set of docker images to emulate the Pepper Naoqi OS 2.5 and 2.9 for cross-compilation of a Gentoo prefix with ROS2. The prefix can then decompressed directly on the Pepper robot to run ROS2 and diverse ML tools localy. 
 
 == Libraries ==
 
